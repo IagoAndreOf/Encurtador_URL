@@ -1,24 +1,24 @@
-# README
+# 🔗 Encurtador de URL
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Projeto desenvolvido em sala utilizando **Ruby on Rails**, **PostgreSQL** e **Tailwind CSS**.  
+O sistema tem como objetivo encurtar URLs de forma prática e rápida, armazenando os links originais e gerando versões curtas que redirecionam o usuário automaticamente.
 
-Things you may want to cover:
 
-* Ruby version
+# Tecnologias utilizadas
 
-* System dependencies
+- **Ruby on Rails** 
+- **PostgreSQL**
+- **Tailwind CSS**
 
-* Configuration
 
-* Database creation
+## ⚙️ Funcionalidades
 
-* Database initialization
+- 🔗 Encurtar URLs rapidamente
+- 📂 Armazenar os links no banco PostgreSQL
+- 🔁 Redirecionamento automático ao acessar a URL curta
+- 🧩 Interface estilizada com Tailwind
 
-* How to run the test suite
+- 🎥 Demonstração em vídeo
 
-* Services (job queues, cache servers, search engines, etc.)
+https://github.com/user-attachments/assets/8b0a1366-855d-467e-b89f-ddc11ed4b665
 
-* Deployment instructions
-
-* ...
