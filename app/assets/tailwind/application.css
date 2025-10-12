@@ -1,0 +1,5 @@
+@import "tailwindcss";
+button:focus {
+  outline: none;
+  box-shadow: none;
+}
